@@ -50,9 +50,9 @@
       ${panel(20, 40, 260, 520, "BROWSER · ANY DEVICE")}
       ${panel(400, 40, 280, 520, "SERVER · NODE.JS ON RAILWAY")}
       ${panel(800, 40, 220, 520, "SUPABASE")}
-      ${card(40, 75, 220, 70, "Public portal", ["home, process, virtual tour"])}
-      ${card(40, 160, 220, 70, "Staff web app", ["dashboard, work orders, reports"])}
-      ${card(40, 245, 220, 70, "3D Digital Twin", ["Three.js · avatars · chat"], { accent: true })}
+      ${card(40, 75, 220, 70, "Trainee pages", ["Visitor journey · public portal"])}
+      ${card(40, 160, 220, 70, "Staff ops console", ["dashboard, work orders, reports"])}
+      ${card(40, 245, 220, 70, "3D Digital Twin", ["Three.js · avatars · quiz pop-up"], { accent: true })}
       ${card(40, 330, 220, 70, "AR & VR", ["QR on phone · WebXR headset"])}
       ${card(40, 455, 220, 70, "Voice chat", ["WebRTC · set up via Socket.IO"])}
       ${card(420, 75, 240, 140, "Express REST API · 31", ["users & roles · quiz & certificate", "emergency · work orders", "notifications · avatars · settings", "role check: admin · engineer · user"], { accent: true })}

@@ -48,12 +48,12 @@ const PROJECTS = [
     type: "Capstone · real client (AE&C)",
     year: "2026",
     highlights: [
-      "Built the trainee-side frontend: 13 of the platform's 26 pages",
+      "Built the trainee-side frontend: 13 of the platform's 29 pages",
       "Sign-in, sign-up and password reset pages, plus the public portal",
       "Safety quiz page and the e-certificate page for trainees who pass",
       "Avatar and settings pages, and testing on parts of the admin side",
     ],
-    link: "https://github.com/sombatchai/Aecverse",
+    link: "https://github.com/chatthadasainoi-cmyk/AECVERSE",
     demo: "https://aecverse.up.railway.app/",
   },
   {
