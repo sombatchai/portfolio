@@ -66,7 +66,7 @@ const PROJECTS = [
     tags: ["React Native", "Expo", "Firebase", "Figma"],
     role: "Back end & UI (team of 5)",
     type: "Course project · 1101103",
-    year: "2025",
+    year: "2026",
     highlights: [
       "Built the user-system back end and database, and linked all user data",
       "Built Login, Register, Forgot Password (OTP), Home, Quest, Trophy, History, Mission, Create Mission and Create Character",
@@ -86,7 +86,7 @@ const PROJECTS = [
     tags: ["React 19", "Vite", "Tailwind CSS", "Recharts", "Firebase Firestore", "SheetJS"],
     role: "Web app developer (frontend + Firebase)",
     type: "Data Analytics team project",
-    year: "2024",
+    year: "2026",
     highlights: [
       "Dashboard of sales, profit, bills and AOV with 7 / 30 / 90-day views",
       "Linear Regression forecast with an Actual vs Forecast chart",
@@ -106,7 +106,7 @@ const PROJECTS = [
     tags: ["Desktop app", "JavaScript", "SQLite", "MySQL"],
     role: "System Designer & Developer",
     type: "Course project",
-    year: "2024",
+    year: "2025 – 2026",
     highlights: [
       "Add, edit and track inventory status for every product",
       "Designed the Dashboard, Product Management, Employee Data and the database",
