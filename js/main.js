@@ -64,7 +64,7 @@ function buildLayout() {
           ${NAV.map(([href, label, ic]) => `<li><a href="${href}" class="${href === current || (current === "project.html" && href === "index.html#work") ? "active" : ""}">${icon(ic)}${label}</a></li>`).join("")}
         </ul>
         <div style="display:flex;gap:10px;align-items:center">
-          <a class="btn btn-sm btn-resume" href="${PROFILE.resume}" download="Sombatchai-Khamkhao-CV.pdf">${icon("download")}Download Resume</a>
+          <a class="btn btn-sm btn-resume" href="${PROFILE.resume}" download="Sombatchai khamkhao-CV.pdf">${icon("download")}Download Resume</a>
           <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks"><span></span><span></span><span></span></button>
         </div>
       </div>

@@ -110,7 +110,7 @@
   $("#contactRow").innerHTML = [
     tel && `<a class="pill" href="${tel}">${IC.phone}${PROFILE.phone}</a>`,
     `<a class="pill" href="${PROFILE.github}" target="_blank" rel="noopener">${IC.github}GitHub</a>`,
-    `<a class="pill fill" href="${PROFILE.resume}" download="Sombatchai-Khamkhao-CV.pdf">${IC.download}Download CV</a>`,
+    `<a class="pill fill" href="${PROFILE.resume}" download="Sombatchai khamkhao-CV.pdf">${IC.download}Download CV</a>`,
   ].filter(Boolean).join("");
 
   /* ---------- intro letters + statement words ---------- */

@@ -10,7 +10,7 @@ const PROFILE = {
   email: "schkkh0@gmail.com",
   phone: "092-560-3744",
   github: "https://github.com/sombatchai",
-  resume: "cv/Sombatchai%20khamkhao.pdf",
+  resume: "cv/Sombatchai%20khamkhao-CV.pdf",
   location: "Nakhon Ratchasima, Thailand",
   summary: "Third-year Digital Technology student at Suranaree University of Technology with a strong passion for software development. Hands-on experience building full-stack web, mobile and database applications with JavaScript, React, Node.js and relational databases. Eager to bring problem-solving, adaptability and cross-functional teamwork to a software developer internship.",
   education: [
