@@ -69,7 +69,7 @@
     },
   };
 
-  const ORDER = ["aecverse", "mission", "retail", "stockmb", "bi", "chainpass", "wifi"].filter(P);
+  const ORDER = ["aecverse", "stockmb", "mission", "retail", "bi", "chainpass", "wifi"].filter(P);
   $("#work").innerHTML = ORDER.map((id, i) => {
     const p = P(id), d = D(id);
     const n = String(i + 1).padStart(2, "0");
