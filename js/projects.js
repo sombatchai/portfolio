@@ -79,8 +79,8 @@ const PROJECTS = [
   {
     id: "retail",
     title: "Retail Insight – Retail Sales Analytics",
-    short: "Web app that turns a shop's sales file into a dashboard, trends, a sales forecast and dead-stock alerts.",
-    long: "Retail Insight is a web app built for a student Data Analytics project. Shop owners import their sales (.xlsx, .xls or .csv) and immediately see an overview, sales trends by category, a Linear Regression demand forecast, AI-assisted reorder suggestions and dead-stock detection, without opening Excel or Power BI. The analysis and statistical models came from the Data Analytics team; I built the web app around them.",
+    short: "Web app that turns a shop's sales file into a dashboard, product rankings and a sales forecast.",
+    long: "Retail Insight is a web app built for a student Data Analytics project. Shop owners import their sales (.xlsx, .xls or .csv) and immediately see an overview, sales share by category, best and slow sellers, per-product statistics and a Linear Regression demand forecast, without opening Excel or Power BI. The analysis and statistical models came from the Data Analytics team; I built the web app around them.",
     category: "web",
     thumb: `<img src="assets/img/projects/retail/cover.jpg" alt="Retail Insight dashboard" loading="lazy" style="width:100%;height:100%;object-fit:cover;object-position:0 0">`,
     tags: ["React 19", "Vite", "Tailwind CSS", "Recharts", "Firebase Firestore", "SheetJS"],
@@ -88,9 +88,9 @@ const PROJECTS = [
     type: "Data Analytics team project",
     year: "2026",
     highlights: [
-      "Dashboard of sales, profit, bills and AOV with 7 / 30 / 90-day views",
+      "Dashboard of total sales, profit, number of sales, average sale value and top-5 products",
       "Linear Regression forecast with an Actual vs Forecast chart",
-      "Dead-stock detection at 30 / 60 / 90 days with the value of tied-up cash",
+      "Per-product mean, standard deviation and coefficient of variation",
       "Excel / CSV import and real-time data from Firebase Firestore",
     ],
     link: "https://github.com/sombatchai/retail-insight",
